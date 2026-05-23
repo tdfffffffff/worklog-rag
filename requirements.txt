@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-openai
+azure-cosmos
+azure-search-documents
+pyodbc
+azure-identity
+azure-keyvault-secrets
+openai
